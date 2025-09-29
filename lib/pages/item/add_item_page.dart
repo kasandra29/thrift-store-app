@@ -68,7 +68,7 @@ class AddItemPageState extends State<AddItemPage> {
     return Container(
       decoration: const BoxDecoration(
         gradient: LinearGradient(
-          colors: [Color(0xFF7209B7), Color(0xFFFF006E)],
+          colors: [Color(0xFF28C59A), Color(0xFFFF96F0)],
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
         ),
@@ -82,8 +82,8 @@ class AddItemPageState extends State<AddItemPage> {
           backgroundColor: Colors.transparent,
           elevation: 0,
           title: Text(
-            '✨ Add Your Thrift',
-            style: GoogleFonts.poppins(
+            '💎 Add Your Pre-Loved Items',
+            style: GoogleFonts.dancingScript(
                 fontSize: 22, fontWeight: FontWeight.bold, color: Colors.white),
           ),
           centerTitle: true,
@@ -144,11 +144,11 @@ class AddItemPageState extends State<AddItemPage> {
                   icon: const Icon(Icons.photo_library, size: 24),
                   label: Text(
                     'Choose Photo',
-                    style: GoogleFonts.poppins(fontWeight: FontWeight.w600),
+                    style: GoogleFonts.gentiumBookPlus(fontWeight: FontWeight.w600),
                   ),
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white.withOpacity(0.9),
-                    foregroundColor: Colors.deepPurple,
+                    backgroundColor: Colors.grey.withOpacity(0.9),
+                    foregroundColor: Colors.white70,
                     padding: const EdgeInsets.symmetric(vertical: 14),
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(12),
@@ -167,7 +167,7 @@ class AddItemPageState extends State<AddItemPage> {
                       onPressed: () => setState(() => _image = null),
                       child: Text(
                         'Re-pick Image',
-                        style: GoogleFonts.poppins(color: Colors.white70),
+                        style: GoogleFonts.gentiumBookPlus(color: Colors.white70),
                       ),
                     ),
                   ],
@@ -179,8 +179,8 @@ class AddItemPageState extends State<AddItemPage> {
                 ElevatedButton(
                   onPressed: canUpload ? _handleUpload : null,
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: Colors.deepPurple,
+                    backgroundColor: Colors.grey,
+                    foregroundColor: Colors.white70,
                     padding: const EdgeInsets.symmetric(vertical: 16),
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(14),
@@ -195,7 +195,7 @@ class AddItemPageState extends State<AddItemPage> {
                   )
                       : Text(
                     'Upload Item',
-                    style: GoogleFonts.poppins(
+                    style: GoogleFonts.gentiumBookPlus(
                       fontSize: 16,
                       fontWeight: FontWeight.bold,
                     ),
