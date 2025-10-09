@@ -43,11 +43,8 @@ class ItemsPageState extends State<ItemsPage> {
       body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
-<<<<<<< HEAD
+
             colors: [Color(0xFF077150), Color(0x846E3069), Color(0xFF73DC7C)],
-=======
-            colors: [Color(0xFF28C59A), Color(0xFFFF96F0)],
->>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
           ),
@@ -60,13 +57,9 @@ class ItemsPageState extends State<ItemsPage> {
                 child: Row(
                   children: [
                     Text(
-<<<<<<< HEAD
+
                       '🛒️ Sansan Secondhand Store',
                       style: GoogleFonts.gentiumBookPlus(
-=======
-                      '🏷️ KC Thrift tore',
-                      style: GoogleFonts.dancingScript(
->>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
                         fontSize: 24,
                         fontWeight: FontWeight.bold,
                         color: Colors.white,
@@ -222,11 +215,7 @@ class ItemsPageState extends State<ItemsPage> {
                                         child: ElevatedButton(
                                           style: ElevatedButton.styleFrom(
                                             backgroundColor:
-<<<<<<< HEAD
                                             const Color(0x8C7AAA81),
-=======
-                                            const Color(0xFF978394),
->>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
                                             padding:
                                             const EdgeInsets.symmetric(
                                                 vertical: 10),
@@ -267,11 +256,7 @@ class ItemsPageState extends State<ItemsPage> {
                 padding: const EdgeInsets.all(16),
                 child: FloatingActionButton.extended(
                   backgroundColor: Colors.grey,
-<<<<<<< HEAD
                   foregroundColor: const Color(0xFFECEBEB),
-=======
-                  foregroundColor: const Color(0xFFD5D5D5),
->>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
                   icon: const Icon(Icons.add),
                   label: Text(
                     'Add New',
