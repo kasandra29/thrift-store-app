@@ -82,7 +82,7 @@ class AddItemPageState extends State<AddItemPage> {
           backgroundColor: Colors.transparent,
           elevation: 0,
           title: Text(
-            '💎 Add Your Pre-Loved Items',
+            '💎 Add Your Thrift',
             style: GoogleFonts.dancingScript(
                 fontSize: 22, fontWeight: FontWeight.bold, color: Colors.white),
           ),
