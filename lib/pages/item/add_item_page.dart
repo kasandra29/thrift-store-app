@@ -66,9 +66,9 @@ class AddItemPageState extends State<AddItemPage> {
     final canUpload = _image != null && !_uploading;
 
     return Container(
-      decoration: const BoxDecoration(
-        gradient: LinearGradient(
-          colors: [Color(0xFF7209B7), Color(0xFFFF006E)],
+      decoration: BoxDecoration(
+        gradient: const LinearGradient(
+          colors: [Color(0xFF077150), Color(0x846E3069), Color(0xFF73DC7C)],
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
         ),
@@ -82,9 +82,12 @@ class AddItemPageState extends State<AddItemPage> {
           backgroundColor: Colors.transparent,
           elevation: 0,
           title: Text(
-            '✨ Add Your Thrift',
-            style: GoogleFonts.poppins(
-                fontSize: 22, fontWeight: FontWeight.bold, color: Colors.white),
+            ' 📌 Add Your Secondhand',
+            style: GoogleFonts.gentiumBookPlus(
+              fontSize: 22,
+              fontWeight: FontWeight.bold,
+              color: Colors.white,
+            ),
           ),
           centerTitle: true,
         ),
@@ -144,11 +147,11 @@ class AddItemPageState extends State<AddItemPage> {
                   icon: const Icon(Icons.photo_library, size: 24),
                   label: Text(
                     'Choose Photo',
-                    style: GoogleFonts.poppins(fontWeight: FontWeight.w600),
+                    style: GoogleFonts.aclonica(fontWeight: FontWeight.w600),
                   ),
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white.withOpacity(0.9),
-                    foregroundColor: Colors.deepPurple,
+                    backgroundColor: Colors.grey.withOpacity(0.9),
+                    foregroundColor: Colors.white70,
                     padding: const EdgeInsets.symmetric(vertical: 14),
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(12),
@@ -195,7 +198,7 @@ class AddItemPageState extends State<AddItemPage> {
                   )
                       : Text(
                     'Upload Item',
-                    style: GoogleFonts.poppins(
+                    style: GoogleFonts.aclonica(
                       fontSize: 16,
                       fontWeight: FontWeight.bold,
                     ),

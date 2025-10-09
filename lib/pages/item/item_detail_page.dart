@@ -22,7 +22,7 @@ class ItemDetailPage extends StatelessWidget {
       body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
-            colors: [Color(0xFFF72585), Color(0xFF3A0CA3)],
+            colors: [Color(0xFF077150), Color(0x846E3069), Color(0xFF73DC7C)],
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
           ),
@@ -48,7 +48,7 @@ class ItemDetailPage extends StatelessWidget {
               if (item == null) {
                 return Center(
                   child: Text(
-                    'Item not found 🤷',
+                    'Item not found 🥱',
                     style: GoogleFonts.poppins(color: Colors.white),
                   ),
                 );
@@ -70,7 +70,7 @@ class ItemDetailPage extends StatelessWidget {
                           const SizedBox(width: 8),
                           Text(
                             'Details',
-                            style: GoogleFonts.poppins(
+                            style: GoogleFonts.gentiumBookPlus(
                               fontSize: 22,
                               fontWeight: FontWeight.w600,
                               color: Colors.white,
@@ -117,7 +117,7 @@ class ItemDetailPage extends StatelessWidget {
                       // Title & price
                       Text(
                         item.title,
-                        style: GoogleFonts.poppins(
+                        style: GoogleFonts.montserrat(
                           fontSize: 26,
                           fontWeight: FontWeight.bold,
                           color: Colors.white,
@@ -126,10 +126,10 @@ class ItemDetailPage extends StatelessWidget {
                       const SizedBox(height: 8),
                       Text(
                         '₱ ${item.price.toStringAsFixed(2)}',
-                        style: GoogleFonts.poppins(
+                        style: GoogleFonts.adventPro(
                           fontSize: 22,
                           fontWeight: FontWeight.w500,
-                          color: Colors.yellowAccent,
+                          color: Colors.deepPurple,
                         ),
                       ),
                       const SizedBox(height: 24),
@@ -146,7 +146,7 @@ class ItemDetailPage extends StatelessWidget {
                           children: [
                             Text(
                               'Description',
-                              style: GoogleFonts.poppins(
+                              style: GoogleFonts.gentiumBookPlus(
                                 fontSize: 18,
                                 fontWeight: FontWeight.w600,
                                 color: Colors.deepPurple,
@@ -191,7 +191,7 @@ class ItemDetailPage extends StatelessWidget {
                     right: 16,
                     child: ElevatedButton(
                       style: ElevatedButton.styleFrom(
-                        backgroundColor: Colors.yellowAccent,
+                        backgroundColor: Colors.grey,
                         padding: const EdgeInsets.symmetric(vertical: 16),
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(12),
@@ -229,7 +229,7 @@ class ItemDetailPage extends StatelessWidget {
                         style: GoogleFonts.poppins(
                           fontSize: 18,
                           fontWeight: FontWeight.bold,
-                          color: Colors.deepPurple,
+                          color: Colors.white70,
                         ),
                       ),
                     ),

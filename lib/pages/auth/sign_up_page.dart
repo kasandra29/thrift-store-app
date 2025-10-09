@@ -36,9 +36,9 @@ class _SignUpPageState extends State<SignUpPage> {
                   width: double.infinity,
                   decoration: const BoxDecoration(
                     gradient: LinearGradient(
-                      colors: [
-                        Color(0xFFF72585),
-                        Color(0xFF3A0CA3),
+                      colors: <Color>[
+                        Color(0xFF42AC8C),
+                        Color(0xFFFB8AEA),
                       ],
                       begin: Alignment.centerLeft,
                       end: Alignment.centerRight,
@@ -125,7 +125,7 @@ class _SignUpPageState extends State<SignUpPage> {
                           height: 50,
                           child: ElevatedButton(
                             style: ElevatedButton.styleFrom(
-                              backgroundColor: const Color(0xFF3A0CA3),
+                              backgroundColor: const Color(0xFF83A5AF),
                               shape: RoundedRectangleBorder(
                                 borderRadius: BorderRadius.circular(12),
                               ),
