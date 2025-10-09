@@ -36,9 +36,14 @@ class _SignInPageState extends State<SignInPage> {
                   decoration: const BoxDecoration(
                     gradient: LinearGradient(
                       colors: [
+<<<<<<< HEAD
                         Color(0xFF077150),
                         Color(0x846E3069),
                         Color(0xFF73DC7C),
+=======
+                        Color(0xFF28C59A), // vibrant pink
+                        Color(0xFFFF96F0), // deep purple
+>>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
                       ],
                       begin: Alignment.centerLeft,
                       end: Alignment.centerRight,
@@ -49,10 +54,17 @@ class _SignInPageState extends State<SignInPage> {
                     ),
                   ),
                   child: Text(
+<<<<<<< HEAD
                     '🛒️ Sansan Secondhand Store',
                     textAlign: TextAlign.center,
                     style: GoogleFonts.gentiumBookPlus(
                       fontSize: 30,
+=======
+                    '🏷️ KC Thrift Store',
+                    textAlign: TextAlign.center,
+                    style: GoogleFonts.dancingScript(
+                      fontSize: 32,
+>>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
                       fontWeight: FontWeight.bold,
                       color: Colors.white,
                     ),
@@ -106,7 +118,11 @@ class _SignInPageState extends State<SignInPage> {
                           height: 50,
                           child: ElevatedButton(
                             style: ElevatedButton.styleFrom(
+<<<<<<< HEAD
                               backgroundColor: const Color(0x8C7AAA81),
+=======
+                              backgroundColor: const Color(0xFF81A89C),
+>>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
                               shape: RoundedRectangleBorder(
                                 borderRadius: BorderRadius.circular(12),
                               ),
@@ -138,8 +154,13 @@ class _SignInPageState extends State<SignInPage> {
                             )
                                 : Text(
                               'Sign In',
+<<<<<<< HEAD
                               style: GoogleFonts.aclonica(
                                 color: Colors.white,
+=======
+                              style: GoogleFonts.gentiumBookPlus(
+                                color: Colors.white70,
+>>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
                                 fontSize: 16,
                                 fontWeight: FontWeight.bold,
                               ),

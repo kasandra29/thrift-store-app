@@ -22,7 +22,11 @@ class ItemDetailPage extends StatelessWidget {
       body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
+<<<<<<< HEAD
             colors: [Color(0xFF077150), Color(0x846E3069), Color(0xFF73DC7C)],
+=======
+            colors: [Color(0xFF28C59A), Color(0xFFFF96F0)],
+>>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
           ),
@@ -48,7 +52,11 @@ class ItemDetailPage extends StatelessWidget {
               if (item == null) {
                 return Center(
                   child: Text(
+<<<<<<< HEAD
                     'Item not found 🥱',
+=======
+                    'Item not found 😞',
+>>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
                     style: GoogleFonts.poppins(color: Colors.white),
                   ),
                 );
@@ -70,7 +78,11 @@ class ItemDetailPage extends StatelessWidget {
                           const SizedBox(width: 8),
                           Text(
                             'Details',
+<<<<<<< HEAD
                             style: GoogleFonts.gentiumBookPlus(
+=======
+                            style: GoogleFonts.dancingScript(
+>>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
                               fontSize: 22,
                               fontWeight: FontWeight.w600,
                               color: Colors.white,
@@ -117,7 +129,11 @@ class ItemDetailPage extends StatelessWidget {
                       // Title & price
                       Text(
                         item.title,
+<<<<<<< HEAD
                         style: GoogleFonts.montserrat(
+=======
+                        style: GoogleFonts.gentiumBookPlus(
+>>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
                           fontSize: 26,
                           fontWeight: FontWeight.bold,
                           color: Colors.white,
@@ -210,7 +226,7 @@ class ItemDetailPage extends StatelessWidget {
                             context: context,
                             builder: (_) => AlertDialog(
                               title: Text('Contact Owner',
-                                  style: GoogleFonts.poppins()),
+                                  style: GoogleFonts.gentiumBookPlus()),
                               content: SelectableText(email,
                                   style: GoogleFonts.poppins()),
                               actions: [
@@ -226,7 +242,7 @@ class ItemDetailPage extends StatelessWidget {
                       },
                       child: Text(
                         'Contact Owner',
-                        style: GoogleFonts.poppins(
+                        style: GoogleFonts.gentiumBookPlus(
                           fontSize: 18,
                           fontWeight: FontWeight.bold,
                           color: Colors.white70,

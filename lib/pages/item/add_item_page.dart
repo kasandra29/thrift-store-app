@@ -66,9 +66,15 @@ class AddItemPageState extends State<AddItemPage> {
     final canUpload = _image != null && !_uploading;
 
     return Container(
+<<<<<<< HEAD
       decoration: BoxDecoration(
         gradient: const LinearGradient(
           colors: [Color(0xFF077150), Color(0x846E3069), Color(0xFF73DC7C)],
+=======
+      decoration: const BoxDecoration(
+        gradient: LinearGradient(
+          colors: [Color(0xFF28C59A), Color(0xFFFF96F0)],
+>>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
         ),
@@ -82,12 +88,18 @@ class AddItemPageState extends State<AddItemPage> {
           backgroundColor: Colors.transparent,
           elevation: 0,
           title: Text(
+<<<<<<< HEAD
             ' 📌 Add Your Secondhand',
             style: GoogleFonts.gentiumBookPlus(
               fontSize: 22,
               fontWeight: FontWeight.bold,
               color: Colors.white,
             ),
+=======
+            '💎 Add Your Thrift',
+            style: GoogleFonts.dancingScript(
+                fontSize: 22, fontWeight: FontWeight.bold, color: Colors.white),
+>>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
           ),
           centerTitle: true,
         ),
@@ -147,7 +159,11 @@ class AddItemPageState extends State<AddItemPage> {
                   icon: const Icon(Icons.photo_library, size: 24),
                   label: Text(
                     'Choose Photo',
+<<<<<<< HEAD
                     style: GoogleFonts.aclonica(fontWeight: FontWeight.w600),
+=======
+                    style: GoogleFonts.gentiumBookPlus(fontWeight: FontWeight.w600),
+>>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
                   ),
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Colors.grey.withOpacity(0.9),
@@ -170,7 +186,7 @@ class AddItemPageState extends State<AddItemPage> {
                       onPressed: () => setState(() => _image = null),
                       child: Text(
                         'Re-pick Image',
-                        style: GoogleFonts.poppins(color: Colors.white70),
+                        style: GoogleFonts.gentiumBookPlus(color: Colors.white70),
                       ),
                     ),
                   ],
@@ -182,8 +198,8 @@ class AddItemPageState extends State<AddItemPage> {
                 ElevatedButton(
                   onPressed: canUpload ? _handleUpload : null,
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: Colors.deepPurple,
+                    backgroundColor: Colors.grey,
+                    foregroundColor: Colors.white70,
                     padding: const EdgeInsets.symmetric(vertical: 16),
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(14),
@@ -198,7 +214,11 @@ class AddItemPageState extends State<AddItemPage> {
                   )
                       : Text(
                     'Upload Item',
+<<<<<<< HEAD
                     style: GoogleFonts.aclonica(
+=======
+                    style: GoogleFonts.gentiumBookPlus(
+>>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
                       fontSize: 16,
                       fontWeight: FontWeight.bold,
                     ),

@@ -12,8 +12,13 @@ import 'pages/item/item_detail_page.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Supabase.initialize(
+<<<<<<< HEAD
     url: 'https://hfccgsthpoteblfqehbz.supabase.co',
     anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhmY2Nnc3RocG90ZWJsZnFlaGJ6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTkxMTIzMTIsImV4cCI6MjA3NDY4ODMxMn0.9Btn7ftPznWrT3Jayae5sJZKOueGonBsekwqq2LMJSM',
+=======
+    url: 'https://ohgninojfustluepdvfb.supabase.co',
+    anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9oZ25pbm9qZnVzdGx1ZXBkdmZiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTgwOTA4MDMsImV4cCI6MjA3MzY2NjgwM30.H3sRfFQfdIiU9jVcY-rN56PHU2PbF41oLTX1QYTeTJ8',
+>>>>>>> 215fc18a7867ac671ce522988f34b3df04d9f355
   );
   runApp(const App());
 }
